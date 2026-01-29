@@ -1,0 +1,27 @@
+function print(x)
+{
+  if (typeof document !== "undefined") {
+    document.body.innerHTML += x + "<br>"
+  } else {
+    console.log(x)
+  }
+}
+
+print(a)
+var a = 20
+
+let b = 25
+const user = { name: "Jyot" }
+
+if(true) {
+  var a = 20
+  let b = 25
+  user.name = "Jyot 2"
+
+  print(a)
+  print(b)
+}
+
+print(a)
+print(b)
+print(user.name)
